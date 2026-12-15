@@ -5,20 +5,20 @@
 class Fasthttpd < Formula
   desc "FastHttpd is a lightweight http server using valyala/fasthttp"
   homepage "https://github.com/fasthttpd/fasthttpd"
-  version "0.16.1"
+  version "0.16.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/fasthttpd/fasthttpd/releases/download/v0.16.1/fasthttpd_0.16.1_darwin_amd64.tar.gz"
-      sha256 "eae015935576cb8fbe24e11aa4dbd99f5b7415e2aae1f22631c19955f45951d2"
+      url "https://github.com/fasthttpd/fasthttpd/releases/download/v0.16.2/fasthttpd_0.16.2_darwin_amd64.tar.gz"
+      sha256 "8f6feb204ab7a8b2dcb36a502920ed564ba3ae4a24219b1885c97300f6649a88"
 
       define_method(:install) do
         bin.install "fasthttpd"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/fasthttpd/fasthttpd/releases/download/v0.16.1/fasthttpd_0.16.1_darwin_arm64.tar.gz"
-      sha256 "b17c6da581d75a20889e627a5059202e49729707617bc21cc04aa2cda8ecbfd0"
+      url "https://github.com/fasthttpd/fasthttpd/releases/download/v0.16.2/fasthttpd_0.16.2_darwin_arm64.tar.gz"
+      sha256 "992792b30c624413915a2d6d7b2b06e2a81fa59efc6efac121a1cd4997ee2dc5"
 
       define_method(:install) do
         bin.install "fasthttpd"
@@ -28,15 +28,15 @@ class Fasthttpd < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fasthttpd/fasthttpd/releases/download/v0.16.1/fasthttpd_0.16.1_linux_amd64.tar.gz"
-      sha256 "013c6fb3b1985c0cf9751e507b3a02a1a44c9cec030549b7d158906bf827087f"
+      url "https://github.com/fasthttpd/fasthttpd/releases/download/v0.16.2/fasthttpd_0.16.2_linux_amd64.tar.gz"
+      sha256 "add47a12c92e4d365e4c022b80dc32649372ac9776a799e8d1149d013ba5db1e"
       define_method(:install) do
         bin.install "fasthttpd"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fasthttpd/fasthttpd/releases/download/v0.16.1/fasthttpd_0.16.1_linux_arm64.tar.gz"
-      sha256 "7ccb86bfd4f8af746500eeb4e379ba3f179d8c75869e138c8bb903769608ae25"
+      url "https://github.com/fasthttpd/fasthttpd/releases/download/v0.16.2/fasthttpd_0.16.2_linux_arm64.tar.gz"
+      sha256 "63e800098495e0d126276b48ce6fde64c8edef23abe6b9b31a56df7a83218f24"
       define_method(:install) do
         bin.install "fasthttpd"
       end
